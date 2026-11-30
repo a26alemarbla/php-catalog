@@ -23,10 +23,22 @@ $products = [
         "price" => 29
     ],
     [
-    "id" => 4,
-    "name" => "Webcam",
-    "category" => "Perifèrics",
-    "price" => 89
+        "id" => 4,
+        "name" => "Webcam",
+        "category" => "Perifèrics",
+        "price" => 89
+    ],
+    [
+        "id" => 5,
+        "name" => "Alfombreta",
+        "category" => "Accessoris",
+        "price" => 15
+    ],
+    [
+        "id" => 6,
+        "name" => "Auriculars",
+        "category" => "Accessoris",
+        "price" => 199
     ]
 ];
 
